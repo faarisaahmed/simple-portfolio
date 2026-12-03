@@ -10,15 +10,7 @@ My personal website. Made with plain HTML and CSS, no JavaScript.
 
 ## Running it
 
-Clone the repo, then in the folder run:
-
-```
-python -m http.server
-```
-
-and open http://localhost:8000 in your browser.
-
-You can also just double click `index.html`.
+The site is live at https://faarisaahmed.github.io/simple-portfolio/
 
 ## Built with
 
