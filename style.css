@@ -18,7 +18,13 @@ footer {
     padding: 10px 32px;
     display: flex;
     justify-content: space-between;
+    align-items: center;
     background-color: rgb(12, 30, 45);
+    font-size: 0.8em;
+}
+
+footer p {
+    margin: 0;
 }
 
 a {
