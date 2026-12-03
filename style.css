@@ -1,0 +1,64 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'JetBrains Mono';
+    font-size: larger;
+    background-color: rgb(41, 61, 87);
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    padding: 24px 32px;
+    flex-grow: 1;
+}
+
+footer {
+    padding: 10px 32px;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(12, 30, 45);
+}
+
+a {
+    color: aliceblue;
+}
+
+img {
+    max-width: none;
+    border-radius: 10px;
+}
+
+.terminal-pic {
+    width: 500px;
+}
+
+.hobbies {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.hobbies img {
+    height: 200px;
+}
+
+.hobbies figure {
+    font-size: 17.5px;
+    width: min-content;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(12, 30, 45);
+}
+
+.navigation {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
